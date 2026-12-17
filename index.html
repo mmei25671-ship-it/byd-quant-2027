@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2027 商业精英挑战赛比亚迪量化分析工具。查看新能源汽车、研发与盈利及 ESG 的年度数据。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#093752">
+  <title>比亚迪量化分析工具</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至分析内容</a>
+  <aside class="sidebar" aria-label="网站导航">
+    <a class="brand" href="#auto">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M5 21v-6m6 6V11m6 10V7m6 14V4" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></span>
+      <span><strong>比亚迪量化分析</strong><small>2027 商业精英挑战赛</small></span>
+    </a>
+    <nav aria-label="研究主线">
+      <span class="nav-label">研究主线</span>
+      <a href="#auto" data-page="auto"><span data-icon="auto"></span>新能源汽车</a>
+      <a href="#innovation" data-page="innovation"><span data-icon="innovation"></span>创新与盈利</a>
+      <a href="#esg" data-page="esg"><span data-icon="esg"></span>ESG 表现</a>
+      <span class="nav-label source-label">参考资料</span>
+      <a href="#sources" data-page="sources"><span data-icon="sources"></span>资料来源与口径</a>
+    </nav>
+    <div class="side-footer"><span data-icon="lock"></span>星之卡比亚迪队开发所有</div>
+  </aside>
+  <div class="main-shell">
+    <header class="masthead">
+      <div>商业案例研究 <span aria-hidden="true">/</span> <strong id="breadcrumb">新能源汽车</strong></div>
+      <span class="ticker">002594.SZ <i></i> 01211.HK</span>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="page-title">
+        <img class="hero-scene" src="./eco-valley.webp" alt="" width="1280" height="720" fetchpriority="high">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p>2027 商业精英挑战赛 <span>·</span> 绿擎未来，智创价值</p>
+          <h1 id="page-title">比亚迪量化分析工具</h1>
+          <div id="hero-description">追踪新能源汽车销量、研发投入与 ESG 年度表现</div>
+        </div>
+      </section>
+      <section class="controls" id="controls" aria-label="年度筛选">
+        <div class="control-heading"><span data-icon="filter"></span><strong>年度比较</strong></div>
+        <label for="year">分析年度<select id="year"></select></label>
+        <label for="base">比较基准<select id="base"></select></label>
+        <p id="period-note">完整年度资料 · 2021–2025</p>
+      </section>
+      <div id="announcement" class="sr-only" aria-live="polite"></div>
+      <div id="pending" hidden></div>
+      <div id="view"></div>
+      <footer class="main-footer"><span>2027 商业精英挑战赛 · 比亚迪案例研究</span><a href="#sources">查看资料来源与计算口径</a></footer>
+      <noscript>请启用 JavaScript 以使用年度比较与互动图表。</noscript>
+    </main>
+  </div>
+</body>
+</html>
